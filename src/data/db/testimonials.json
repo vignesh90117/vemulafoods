@@ -1,0 +1,29 @@
+[
+  {
+    "id": "test-1",
+    "name": "Ravi Teja",
+    "role": "Proprietor",
+    "company": "Teja Supermarkets, Hyderabad",
+    "content": "Our customers love the consistency of Vemula Foods Basmati Rice and Toor Dal. The packaging is premium, and their supply chain is highly reliable.",
+    "rating": 5,
+    "image": "/images/testimonials/user1.svg"
+  },
+  {
+    "id": "test-2",
+    "name": "Sunita Sharma",
+    "role": "Home Maker",
+    "company": "Delhi",
+    "content": "The Sharbati Atta is exceptionally soft. Rotis stay soft even after 6 hours. I feel secure feeding my family healthy, unpolished dals.",
+    "rating": 5,
+    "image": "/images/testimonials/user2.svg"
+  },
+  {
+    "id": "test-3",
+    "name": "Chef Vikrant Kapoor",
+    "role": "Executive Chef",
+    "company": "The Grand Palace Hotel",
+    "content": "For a chef, grain elongation and aroma are everything. Vemula Foods Aged Basmati performs consistently in every batch. Truly a premium product.",
+    "rating": 5,
+    "image": "/images/testimonials/user3.svg"
+  }
+]

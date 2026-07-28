@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+    <rect width="600" height="400" fill="#eceff1"/>
+    <rect x="150" y="180" width="200" height="100" fill="#90a4ae" rx="5"/>
+    <rect x="350" y="210" width="80" height="70" fill="#546e7a" rx="5"/>
+    <circle cx="210" cy="280" r="20" fill="#37474f"/>
+    <circle cx="370" cy="280" r="20" fill="#37474f"/>
+    <text x="300" y="350" font-family="sans-serif" font-size="20" font-weight="bold" fill="#263238" text-anchor="middle">Logistics Dispatch</text>
+  </svg>

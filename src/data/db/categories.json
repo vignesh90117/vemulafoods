@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cat-1",
+    "name": "Rice",
+    "slug": "rice",
+    "description": "Premium aromatic basmati and short grain rice sourced directly from farms.",
+    "image": "/images/categories/rice.png",
+    "createdAt": "2026-06-27T20:45:20.828Z"
+  },
+  {
+    "id": "cat-2",
+    "name": "Pulses",
+    "slug": "pulses",
+    "description": "Nutritious, high-protein organic dals and beans cleaned and processed to perfection.",
+    "image": "/images/categories/pulses.png",
+    "createdAt": "2026-06-27T20:45:20.828Z"
+  },
+  {
+    "id": "cat-3",
+    "name": "Grains",
+    "slug": "grains",
+    "description": "Whole grains like wheat, barley, and oats packed with dietary fiber and natural goodness.",
+    "image": "/images/categories/grains.png",
+    "createdAt": "2026-06-27T20:45:20.828Z"
+  },
+  {
+    "id": "cat-4",
+    "name": "Millets",
+    "slug": "millets",
+    "description": "Superfood millets rich in minerals, gluten-free, and ideal for a healthy diet.",
+    "image": "/images/categories/millets.png",
+    "createdAt": "2026-06-27T20:45:20.828Z"
+  },
+  {
+    "id": "cat-5",
+    "name": "Flour",
+    "slug": "flour",
+    "description": "Chakki-fresh whole wheat flour, multigrain flour, and gluten-free ragi flour.",
+    "image": "/images/categories/flour.png",
+    "createdAt": "2026-06-27T20:45:20.828Z"
+  },
+  {
+    "id": "cat-6",
+    "name": "Future Products",
+    "slug": "future-products",
+    "description": "Upcoming range of cold-pressed oils, pure spices, and organic masalas coming soon.",
+    "image": "/images/categories/future.png",
+    "createdAt": "2026-06-27T20:45:20.828Z"
+  }
+]

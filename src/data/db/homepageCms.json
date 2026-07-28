@@ -1,0 +1,11 @@
+[
+  {
+    "id": "homepage_content",
+    "heroTitle": "Pure Grains. Pure Trust.",
+    "heroSubtitle": "Sourcing the finest grains, rice, pulses, and millets directly from Indian farmers to bring nourishment to your family.",
+    "heroBgImage": "/images/hero/hero_bg.png",
+    "whyChooseUsJson": "[{\"title\":\"Farmer Direct Sourcing\",\"description\":\"We source directly from farm unions, ensuring fair pricing for farmers and pure crops for consumers.\"},{\"title\":\"Optical Sorting Technology\",\"description\":\"Advanced sortex machines remove impurities, damaged grains, and foreign particles completely.\"},{\"title\":\"Zero Polishing\",\"description\":\"No artificial oil, powder, or water polishing is done to our dals, keeping their nutrition intact.\"}]",
+    "processJson": "[{\"step\":\"1\",\"title\":\"Farm Sourcing\",\"description\":\"Selecting prime fields and sourcing directly at harvest.\"},{\"step\":\"2\",\"title\":\"Rigorous Testing\",\"description\":\"Verifying grain size, moisture, and chemical-free status.\"},{\"step\":\"3\",\"title\":\"optical sorting\",\"description\":\"Passing through multi-channel sortex color cleaners.\"},{\"step\":\"4\",\"title\":\"Premium Packaging\",\"description\":\"Nitrogen-flushed packing to prevent oxidation and moisture.\"}]",
+    "updatedAt": "2026-06-29T11:45:00.902Z"
+  }
+]

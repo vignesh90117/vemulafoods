@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+    <rect width="400" height="400" fill="#fdfbf7"/>
+    <rect x="80" y="60" width="240" height="280" rx="20" fill="#ffffff" stroke="#f2ead5" stroke-width="2"/>
+    <rect x="80" y="60" width="240" height="60" rx="20" fill="#6D4C41"/>
+    <text x="200" y="100" font-family="sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">VEMULA FOODS</text>
+    <text x="200" y="190" font-family="serif" font-size="24" font-weight="bold" fill="#D4A017" text-anchor="middle">JOWAR GRAINS</text>
+    <text x="200" y="220" font-family="sans-serif" font-size="12" fill="#4b5563" text-anchor="middle">Sorghum Millets</text>
+    <text x="200" y="315" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2E7D32" text-anchor="middle">GLUTEN FREE</text>
+  </svg>

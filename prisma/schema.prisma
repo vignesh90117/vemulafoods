@@ -1,0 +1,187 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  name      String
+  role      String   @default("ADMIN")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Product {
+  id           String   @id @default(uuid())
+  name         String
+  slug         String   @unique
+  categorySlug String
+  description  String
+  nutrition    String   // JSON string representing nutrition facts
+  benefits     String   // Comma-separated or JSON array of benefits
+  sizes        String   // Comma-separated packaging sizes, e.g., "1kg, 5kg, 10kg, 25kg"
+  images       String   // Comma-separated list of image paths
+  availability Boolean  @default(true)
+  brochureUrl  String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  category     Category @relation(fields: [categorySlug], references: [slug])
+}
+
+model Category {
+  id          String    @id @default(uuid())
+  name        String
+  slug        String    @unique
+  description String
+  image       String
+  products    Product[]
+  createdAt   DateTime  @default(now())
+}
+
+model Blog {
+  id          String   @id @default(uuid())
+  title       String
+  slug        String   @unique
+  content     String
+  excerpt     String
+  image       String
+  category    String
+  author      String
+  readTime    String
+  publishedAt DateTime @default(now())
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Gallery {
+  id        String   @id @default(uuid())
+  imageUrl  String
+  caption   String
+  category  String   // "factory", "rice", "pulses", "packaging", "warehouse", "events", "farmers", "vehicles"
+  createdAt DateTime @default(now())
+}
+
+model DealerRequest {
+  id          String   @id @default(uuid())
+  name        String
+  companyName String
+  email       String
+  phone       String
+  state       String
+  city        String
+  message     String
+  status      String   @default("PENDING") // "PENDING", "APPROVED", "REJECTED"
+  createdAt   DateTime @default(now())
+}
+
+model DistributorRequest {
+  id              String   @id @default(uuid())
+  name            String
+  companyName     String
+  email           String
+  phone           String
+  state           String
+  city            String
+  investmentRange String
+  experience      String
+  message         String
+  status          String   @default("PENDING") // "PENDING", "APPROVED", "REJECTED"
+  createdAt       DateTime @default(now())
+}
+
+model ContactMessage {
+  id        String   @id @default(uuid())
+  name      String
+  email     String
+  phone     String
+  subject   String
+  message   String
+  status    String   @default("UNREAD") // "UNREAD", "READ", "REPLIED"
+  createdAt DateTime @default(now())
+}
+
+model Subscriber {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
+
+model CareerOpening {
+  id           String              @id @default(uuid())
+  title        String
+  department   String
+  location     String
+  type         String              // "Full-time", "Part-time", "Contract"
+  experience   String
+  description  String
+  requirements String              // Semicolon-separated or JSON list of requirements
+  createdAt    DateTime            @default(now())
+  applications CareerApplication[]
+}
+
+model CareerApplication {
+  id          String        @id @default(uuid())
+  openingId   String
+  name        String
+  email       String
+  phone       String
+  resumeUrl   String
+  coverLetter String?
+  status      String        @default("PENDING") // "PENDING", "REVIEWING", "ACCEPTED", "REJECTED"
+  createdAt   DateTime      @default(now())
+  opening     CareerOpening @relation(fields: [openingId], references: [id], onDelete: Cascade)
+}
+
+model Faq {
+  id        String   @id @default(uuid())
+  question  String
+  answer    String
+  category  String   // "general", "products", "distributor", "dealer", "quality"
+  createdAt DateTime @default(now())
+}
+
+model Testimonial {
+  id        String   @id @default(uuid())
+  name      String
+  role      String
+  company   String
+  content   String
+  rating    Int      @default(5)
+  image     String
+  createdAt DateTime @default(now())
+}
+
+model HomepageCMS {
+  id              String   @id @default("homepage_content")
+  heroTitle       String
+  heroSubtitle    String
+  heroBgImage     String
+  whyChooseUsJson String   // JSON string
+  processJson     String   // JSON string
+  updatedAt       DateTime @updatedAt
+}
+
+model Order {
+  id              String      @id @default(uuid())
+  customerName    String
+  customerEmail   String
+  customerPhone   String
+  address         String
+  city            String
+  state           String
+  zipCode         String
+  paymentMethod   String      // "COD", "UPI", "CARD"
+  paymentStatus   String      @default("PENDING") // "PENDING", "COMPLETED", "FAILED"
+  orderStatus     String      @default("PENDING") // "PENDING", "PROCESSING", "SHIPPED", "DELIVERED"
+  itemsJson       String      // JSON string representing ordered items
+  totalAmount     Float
+  createdAt       DateTime    @default(now())
+  updatedAt       DateTime    @updatedAt
+}

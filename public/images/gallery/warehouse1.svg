@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+    <rect width="600" height="400" fill="#efebe9"/>
+    <rect x="150" y="150" width="120" height="150" fill="#d7ccc8"/>
+    <rect x="330" y="150" width="120" height="150" fill="#d7ccc8"/>
+    <text x="300" y="350" font-family="sans-serif" font-size="20" font-weight="bold" fill="#4e342e" text-anchor="middle">Stock Warehousing</text>
+  </svg>

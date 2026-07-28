@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+    <rect width="600" height="400" fill="#e0f2f1"/>
+    <circle cx="300" cy="180" r="60" fill="#b2dfdb"/>
+    <rect x="280" y="240" width="40" height="60" fill="#00695c"/>
+    <text x="300" y="350" font-family="sans-serif" font-size="20" font-weight="bold" fill="#004d40" text-anchor="middle">Automated Bagging</text>
+  </svg>

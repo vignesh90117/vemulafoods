@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+    <rect width="600" height="400" fill="#edf3f0"/>
+    <circle cx="300" cy="180" r="80" fill="#cbe3d5"/>
+    <path d="M280 180 Q300 130 320 180 T360 180" stroke="#2E7D32" stroke-width="6" fill="none"/>
+    <text x="300" y="320" font-family="serif" font-size="28" font-weight="bold" fill="#1b4d22" text-anchor="middle">The Comeback of Ancient Millets</text>
+  </svg>

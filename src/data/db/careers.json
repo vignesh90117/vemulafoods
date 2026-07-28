@@ -1,0 +1,22 @@
+[
+  {
+    "id": "job-1",
+    "title": "Area Sales Manager",
+    "department": "Sales & Marketing",
+    "location": "Vijayawada, AP",
+    "type": "Full-time",
+    "experience": "3-5 years",
+    "description": "We are looking for an aggressive Area Sales Manager to handle distributor expansion and retail shop penetration in coastal Andhra Pradesh.",
+    "requirements": "Experience in FMCG/Food sales;Fluency in Telugu and English;Proven track record of building retail networks;Willingness to travel extensively"
+  },
+  {
+    "id": "job-2",
+    "title": "Quality Control Chemist",
+    "department": "Quality Assurance",
+    "location": "Processing Plant, Guntur",
+    "type": "Full-time",
+    "experience": "2-4 years",
+    "description": "Responsible for batch testing of incoming raw materials and outgoing packaged foods for compliance with FSSAI standards.",
+    "requirements": "B.Sc/M.Sc in Food Technology or Chemistry;Familiarity with lab testing equipment;Knowledge of HACCP and ISO standards;Attention to detail"
+  }
+]

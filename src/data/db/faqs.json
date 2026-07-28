@@ -1,0 +1,32 @@
+[
+  {
+    "id": "faq-1",
+    "question": "Where are Vemula Foods products sourced from?",
+    "answer": "Our products are sourced directly from partner farmers in fertile agricultural zones across India, including Madhya Pradesh for Sharbati Wheat, Latur for Pulses, and the Indo-Gangetic plains for Basmati Rice.",
+    "category": "general"
+  },
+  {
+    "id": "faq-2",
+    "question": "Are your products completely organic?",
+    "answer": "We offer both organic and premium naturally-grown product ranges. Our pulses and millets undergo zero chemical polishing, preserving their raw nutritional coat.",
+    "category": "products"
+  },
+  {
+    "id": "faq-3",
+    "question": "What is the shelf life of your flours?",
+    "answer": "Because we do not add artificial preservatives, our stone-ground flours have a shelf life of 3 to 4 months. We recommend storing them in airtight containers in a cool, dry place.",
+    "category": "products"
+  },
+  {
+    "id": "faq-4",
+    "question": "How can I become an authorized distributor?",
+    "answer": "You can apply through our Distributor Page. Fill out the comprehensive form, and our regional sales manager will contact you within 2-3 business days to discuss warehouse space and margin requirements.",
+    "category": "distributor"
+  },
+  {
+    "id": "faq-5",
+    "question": "What quality certifications do you hold?",
+    "answer": "Vemula Foods is ISO 22000:2018 certified, FSSAI approved, and conforms to HACCP food safety standards. All batches are tested in our in-house lab before packaging.",
+    "category": "quality"
+  }
+]

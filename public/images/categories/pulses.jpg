@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+    <rect width="400" height="300" fill="#fffcf4"/>
+    <circle cx="200" cy="150" r="80" fill="#fdf3db"/>
+    <circle cx="170" cy="140" r="15" fill="#6D4C41"/>
+    <circle cx="200" cy="165" r="18" fill="#D4A017"/>
+    <circle cx="230" cy="135" r="14" fill="#2E7D32"/>
+    <text x="200" y="260" font-family="serif" font-size="24" font-weight="bold" fill="#4a3b1a" text-anchor="middle">Organic Pulses</text>
+  </svg>

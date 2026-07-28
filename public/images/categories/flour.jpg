@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+    <rect width="400" height="300" fill="#fbfbfa"/>
+    <path d="M150 200 Q200 120 250 200 Z" fill="#ebdcb9" opacity="0.8"/>
+    <path d="M170 200 Q200 150 230 200 Z" fill="#f2ead5"/>
+    <text x="200" y="260" font-family="serif" font-size="24" font-weight="bold" fill="#584c30" text-anchor="middle">Chakki Flours</text>
+  </svg>

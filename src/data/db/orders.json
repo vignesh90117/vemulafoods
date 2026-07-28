@@ -1,0 +1,53 @@
+[
+  {
+    "id": "orders-bc0b9ab0",
+    "customerName": "vignesh vemula",
+    "customerEmail": "vigneshvemula93@gmail.com",
+    "customerPhone": "7896541230",
+    "address": "nizam patanam vari street",
+    "city": "repalle",
+    "state": "Andhra Pradesh",
+    "zipCode": "522260",
+    "paymentMethod": "COD",
+    "paymentStatus": "COMPLETED",
+    "totalAmount": 178,
+    "itemsJson": "[{\"id\":\"products-75b2aba8\",\"name\":\"white rice \",\"slug\":\"white-rice\",\"image\":\"/uploads/img-1782733323901-10484092.jpg\",\"size\":\"1kg\",\"price\":79,\"quantity\":1}]",
+    "orderStatus": "DELIVERED",
+    "createdAt": "2026-07-13T08:33:03.864Z",
+    "updatedAt": "2026-07-13T08:43:47.282Z"
+  },
+  {
+    "id": "orders-4ee63c28",
+    "customerName": "Vignesh Vemula",
+    "customerEmail": "customer@example.com",
+    "customerPhone": "6301870343",
+    "address": "12-34 Main Bazar Road, Repalle",
+    "city": "Repalle",
+    "state": "Andhra Pradesh",
+    "zipCode": "522265",
+    "paymentMethod": "COD",
+    "paymentStatus": "COMPLETED",
+    "totalAmount": 1397,
+    "itemsJson": "[{\"id\":\"prod-1\",\"name\":\"Premium Basmati Rice (Royal Aroma)\",\"slug\":\"premium-basmati-rice\",\"image\":\"/images/products/basmati.png\",\"size\":\"5kg\",\"price\":449,\"quantity\":2},{\"id\":\"prod-7\",\"name\":\"Chakki Fresh Atta\",\"slug\":\"atta\",\"image\":\"/images/products/atta.png\",\"size\":\"10kg\",\"price\":499,\"quantity\":1}]",
+    "orderStatus": "DELIVERED",
+    "createdAt": "2026-07-13T08:40:48.260Z",
+    "updatedAt": "2026-07-13T08:43:56.238Z"
+  },
+  {
+    "id": "orders-6e0ac242",
+    "customerName": "vignesh vemula",
+    "customerEmail": "vigneshvemula93@gmail.com",
+    "customerPhone": "9848927202",
+    "address": "nizam patanam vari street",
+    "city": "repalle",
+    "state": "Andhra Pradesh",
+    "zipCode": "522265",
+    "paymentMethod": "COD",
+    "paymentStatus": "PENDING",
+    "totalAmount": 1299,
+    "itemsJson": "[{\"id\":\"products-75b2aba8\",\"name\":\"white rice \",\"slug\":\"white-rice\",\"image\":\"/uploads/img-1782733323901-10484092.jpg\",\"size\":\"25kg\",\"price\":1299,\"quantity\":1}]",
+    "orderStatus": "PENDING",
+    "createdAt": "2026-07-22T05:09:58.448Z",
+    "updatedAt": "2026-07-22T05:09:58.448Z"
+  }
+]

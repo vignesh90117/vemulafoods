@@ -1,0 +1,11 @@
+[
+  {
+    "id": "admin-1",
+    "email": "admin@vemulafoods.com",
+    "password": "VemulaAdmin2026!",
+    "name": "Vemula Admin",
+    "role": "ADMIN",
+    "createdAt": "2026-06-27T20:45:20.825Z",
+    "updatedAt": "2026-06-27T20:45:20.826Z"
+  }
+]

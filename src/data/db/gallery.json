@@ -1,0 +1,46 @@
+[
+  {
+    "id": "gal-1",
+    "imageUrl": "/images/gallery/factory1.png",
+    "caption": "State-of-the-art optical sortex machines sorting grains.",
+    "category": "factory"
+  },
+  {
+    "id": "gal-2",
+    "imageUrl": "/images/gallery/rice_field.png",
+    "caption": "Our basmati rice fields during harvest season.",
+    "category": "farmers"
+  },
+  {
+    "id": "gal-3",
+    "imageUrl": "/images/gallery/warehouse1.png",
+    "caption": "Clean, temperature-controlled product warehouse.",
+    "category": "warehouse"
+  },
+  {
+    "id": "gal-4",
+    "imageUrl": "/images/gallery/packaging1.png",
+    "caption": "Automated nitrogen-flushed packaging line.",
+    "category": "packaging"
+  },
+  {
+    "id": "gal-5",
+    "imageUrl": "/images/gallery/farmers1.png",
+    "caption": "Empowering local farmers through fair-trade sourcing.",
+    "category": "farmers"
+  },
+  {
+    "id": "gal-6",
+    "imageUrl": "/images/gallery/reefer_truck.png",
+    "caption": "Our delivery fleet ready for dispatch.",
+    "category": "vehicles"
+  },
+  {
+    "id": "gallery-28e910ae",
+    "imageUrl": "/uploads/img-1782733424414-727743447.jpg",
+    "caption": "product sample ",
+    "category": "factory",
+    "createdAt": "2026-06-29T11:43:46.655Z",
+    "updatedAt": "2026-06-29T11:43:46.655Z"
+  }
+]
