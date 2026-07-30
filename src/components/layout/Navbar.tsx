@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { Menu, X, ChevronDown, Scale, Lock, ShieldCheck, FileText, Phone, Truck, Sparkles, ShoppingBag, ArrowRight } from 'lucide-react';
+import { Menu, X, ChevronDown, Scale, Lock, ShieldCheck, Truck, Sparkles, ShoppingBag, ArrowRight, Phone } from 'lucide-react';
 import { useLanguage } from '@/context/LanguageContext';
 import { useCompare } from '@/context/CompareContext';
 import { useCart } from '@/context/CartContext';
@@ -24,7 +24,6 @@ export const Navbar: React.FC = () => {
   
   const { cartCount } = useCart();
 
-  // Close mobile menu when pathname changes
   useEffect(() => {
     setMobileMenuOpen(false);
   }, [pathname]);
@@ -42,14 +41,14 @@ export const Navbar: React.FC = () => {
   }, []);
 
   const navLinks = [
-    { href: '/', label: t('nav.home') },
+    { href: '/', label: t('nav.home') || 'Home' },
     { href: '/customer', label: '🛒 Customer Shop' },
-    { href: '/about', label: t('nav.about') },
-    { href: '/products', label: t('nav.products'), isProducts: true },
-    { href: '/quality', label: t('nav.quality') },
-    { href: '/gallery', label: t('nav.gallery') },
-    { href: '/blog', label: t('nav.blog') },
-    { href: '/contact', label: t('nav.contact') },
+    { href: '/about', label: t('nav.about') || 'About Us' },
+    { href: '/products', label: t('nav.products') || 'Products', isProducts: true },
+    { href: '/quality', label: t('nav.quality') || 'Sortex Quality' },
+    { href: '/gallery', label: t('nav.gallery') || 'Gallery' },
+    { href: '/blog', label: t('nav.blog') || 'Blog' },
+    { href: '/contact', label: t('nav.contact') || 'Contact' },
   ];
 
   const categories = [
@@ -100,7 +99,7 @@ export const Navbar: React.FC = () => {
         className={`w-full transition-all duration-300 ${
           isScrolled
             ? 'bg-white/95 backdrop-blur-md shadow-md shadow-emerald-950/5 py-3 border-b border-gray-150'
-            : 'bg-white/80 backdrop-blur-sm py-4 border-b border-gray-100'
+            : 'bg-white/90 backdrop-blur-sm py-4 border-b border-gray-100'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -162,7 +161,7 @@ export const Navbar: React.FC = () => {
                               <span className="text-xs uppercase font-extrabold text-amber-600 tracking-wider">
                                 Product Categories
                               </span>
-                              <span className="text-[10px] text-gray-400 font-medium">Sortex Cleaned</span>
+                              <span className="text-[10px] text-gray-400 font-medium">100% Sortex Cleaned</span>
                             </div>
                             {categories.map(cat => (
                               <Link
@@ -391,4 +390,5 @@ export const Navbar: React.FC = () => {
     </header>
   );
 };
+
 export default Navbar;

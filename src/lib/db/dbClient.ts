@@ -7,7 +7,10 @@ const globalForPrisma = globalThis as unknown as { prisma: PrismaClient };
 let prismaClient: any = null;
 
 if (typeof window === 'undefined') {
-  if (process.env.DATABASE_URL && process.env.DATABASE_URL.trim() !== '') {
+  const dbUrl = process.env.DATABASE_URL || '';
+  const isPlaceholder = dbUrl.includes('hostname') || dbUrl.includes('username:password');
+  
+  if (dbUrl.trim() !== '' && !isPlaceholder) {
     if (!globalForPrisma.prisma) {
       globalForPrisma.prisma = new PrismaClient();
     }
@@ -16,7 +19,7 @@ if (typeof window === 'undefined') {
 }
 
 // Select active database client based on environment configuration
-// Cast to any to avoid minor typescript differences in complex Prisma typing
 export const db: any = (prismaClient) ? prismaClient : mockDb;
+
 
 export default db;

@@ -1,19 +1,9 @@
 import type { Metadata } from 'next';
-import { Playfair_Display, Inter } from 'next/font/google';
+import { Inter } from 'next/font/google';
 import './globals.css';
 import Providers from './providers';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
-import ProductComparison from '@/components/products/ProductComparison';
-import BackToTop from '@/components/common/BackToTop';
-import FloatingWhatsApp from '@/components/common/FloatingWhatsApp';
-import Premium3DBackground from '@/components/common/Premium3DBackground';
-
-const playfairDisplay = Playfair_Display({
-  subsets: ['latin'],
-  variable: '--font-playfair-display',
-  display: 'swap',
-});
 
 const inter = Inter({
   subsets: ['latin'],
@@ -26,20 +16,9 @@ export const metadata: Metadata = {
     default: 'Vemula Foods | Pure Grains. Pure Trust.',
     template: '%s | Vemula Foods',
   },
-  description: 'Vemula Foods is a premium FMCG brand packaging unpolished, sortex-cleaned, and natural grains, pulses, millets, and flours sourced directly from farmers.',
-  keywords: ['Vemula Foods', 'Unpolished Dal', 'Sortex Cleaned Rice', 'Premium Basmati', 'Organic Millets', 'Farmer Sourced Grains', 'Healthy Grains India'],
+  description: 'Direct-from-farm unpolished & 100% Sortex cleaned grains, pulses, millets, and stone-ground flours. Order fresh Basmati, Toor Dal, Sona Masoori, and Atta with free doorstep delivery.',
+  keywords: ['Vemula Foods', 'Sortex Cleaned Rice', 'Unpolished Dals', 'Organic Pulses', 'Basmati Rice', 'Sona Masoori', 'Millets', 'Chakki Fresh Atta', 'Grain Supplier India'],
   metadataBase: new URL('https://vemulafoods.com'),
-  alternates: {
-    canonical: '/',
-  },
-  openGraph: {
-    title: 'Vemula Foods | Pure Grains. Pure Trust.',
-    description: 'Premium unpolished rice, pulses, millets, and flours directly from Indian fields.',
-    url: 'https://vemulafoods.com',
-    siteName: 'Vemula Foods',
-    locale: 'en_IN',
-    type: 'website',
-  },
 };
 
 export default function RootLayout({
@@ -50,19 +29,15 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${playfairDisplay.variable} ${inter.variable} h-full scroll-smooth antialiased`}
+      className={`${inter.variable} h-full scroll-smooth antialiased bg-slate-50 text-gray-900`}
     >
-      <body className="min-h-full flex flex-col font-sans bg-transparent text-gray-800">
+      <body className="min-h-full flex flex-col font-sans bg-slate-50 text-gray-900">
         <Providers>
-          <Premium3DBackground />
           <Navbar />
-          <div className="flex-grow flex flex-col pt-20 z-10 relative">
+          <main className="flex-grow pt-24 flex flex-col z-10 relative">
             {children}
-          </div>
+          </main>
           <Footer />
-          <ProductComparison />
-          <BackToTop />
-          <FloatingWhatsApp />
         </Providers>
       </body>
     </html>
